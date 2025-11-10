@@ -832,6 +832,10 @@
                 display: none;
             }
 
+            .phone-container{
+                display: none;
+            }
+
             .phone-container {
                 width: 200px;
             }
