@@ -41,11 +41,9 @@
             padding: 20px;
         }
 
-        .content1 h1 {
-            font-size: 100px;
-            font-weight: bold;
-            margin-bottom: -10px;
-            color: #ffffff;
+        .content1 img {
+           width: 200px;
+           height: 60px;
         }
 
         .content1 h2 {
@@ -204,7 +202,7 @@
 
         .features-section {
             padding: 60px 20px;
-            background-image: linear-gradient(to bottom, rgb(255, 221, 221), rgb(255, 255, 255));
+            background-image: linear-gradient(to bottom, rgb(254, 244, 244), rgb(255, 255, 255));
         }
 
         .features-section h1 {
@@ -252,7 +250,7 @@
 
         .feature-card img {
             width: 60px;
-            height: 30px;
+            height: 40px;
         }
 
         .phone-container {
@@ -265,13 +263,14 @@
             max-width: 300px;
             position: relative;
             bottom: 0px;
+            right: 8%;
         }
 
 
         .center-card {
             position: absolute;
             top: 60%;
-            left: 60%;
+            left: 50%;
             transform: translate(-50%, -50%);
             background: white;
             border-radius: 15px;
@@ -724,10 +723,7 @@
         /* RESPONSIVE DESIGN SECTION */
 
         @media (max-width: 1024px) {
-            .content1 h1 {
-                font-size: 70px;
-            }
-
+            
             .content1 h2 {
                 font-size: 36px;
             }
@@ -781,8 +777,8 @@
                 height: 90vh;
             }
 
-            .content1 h1 {
-                font-size: 60px;
+            .content1 img {
+                width: 180px;
             }
 
             .content1 h2 {
@@ -910,8 +906,8 @@
                 padding: 10px;
             }
 
-            .content1 h1 {
-                font-size: 45px;
+            .content1 img {
+                width: 160px;
             }
 
             .content1 h2 {
@@ -1023,9 +1019,7 @@
         }
 
         @media (max-width: 360px) {
-            .content1 h1 {
-                font-size: 38px;
-            }
+           
 
             .content1 h2 {
                 font-size: 18px;
